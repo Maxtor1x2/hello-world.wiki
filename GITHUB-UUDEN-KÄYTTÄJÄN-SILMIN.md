@@ -16,7 +16,10 @@ Komento poistaa aina viimeisimmän merkinnän ***Commits*** historiastasi. Lopuk
 git push origin HEAD --force
 ```
 ***
-##### Seuraavaksi tässä kiinnostaa kuinka wikin muutoshistoriaa (Revisions) siivotaan. Ehkä sekin selviää tässä myöhemmin. #####
+## Wikin Revision historia
+Tämä wikin muutoshistoria ei ole pysyvä. Eilen tekemäni muutokset ovat historiasta kadonneet.
+
+##### Mitähän tässä seuraavaksi tutkisi. Ehkä sekin selviää tässä myöhemmin. #####
 
 
 
