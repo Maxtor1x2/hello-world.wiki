@@ -1,6 +1,7 @@
 Tämä Wiki on osa ***hello-world*** prepositiotani. Olen uusi käyttäjä, ja laitan oman edistymiseni myötä uusia merkintöjä tänne Wiki sivulleni, niin kauan kuin tämä projekti kiinnostaa.
 
 ## Commits historian siivous
+![](https://s6.gifyu.com/images/Valinta_052.png)
 Uudella käyttäjälle tulee opetellessa tapahtumahistoriaan paljon paljastavia merkintöjä, jotka haluaisi poistaa näkyvistä kokonaan. Seuraavassa kerron kuinka se tapahtuu.
 
 Kloonaa prepositio omalle koneellesi. Voit tehdä sen noista ***"Clone or download"*** painikkeista tai sitten omalta koneeltasi käsin komennolla:
