@@ -16,6 +16,11 @@ Komento poistaa aina viimeisimmän merkinnän ***Commits*** historiastasi. Lopuk
 git push origin HEAD --force
 ```
 ***
+##### Seuraavaksi tässä kiinnostaa kuinka wikin muutoshistoriaa (Revisions) siivotaan. Ehkä sekin selviää tässä myöhemmin. #####
+
+
+
+
 
 * Uuden preposition luominen.
 * Preposition muokkaaminen,
