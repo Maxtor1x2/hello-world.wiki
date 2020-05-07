@@ -18,7 +18,7 @@ git push origin HEAD --force
 ```
 ***
 ## Wikin Revision historia
-Tämä wikin muutoshistoria ei ole pysyvä. Eilen tekemäni muutokset ovat historiasta kadonneet.
+Tämä wikin muutoshistoria ei ole pysyvä. Eilen tekemäni muutokset ovat historiasta kadonneet. Myöskin tuon sivun nimen korjailu nollaa muutoshistorian välittömästi.
 
 ##### Mitähän tässä seuraavaksi tutkisi. Ehkä sekin selviää tässä myöhemmin. #####
 
