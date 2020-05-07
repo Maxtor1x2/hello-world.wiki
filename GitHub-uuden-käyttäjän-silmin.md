@@ -26,7 +26,7 @@ Tämä wikin muutoshistoria ei ole pysyvä. Eilen tekemäni muutokset ovat histo
 ***
 
 ## Kuvien tuonti ja asemointi
-Tämä tuotti päänvaivaa, kunnes löysin sivun jossa asia kerrotaan hyvin yksiselitteisesti: [https://gist.github.com/DavidWells/](https://gist.github.com/DavidWells/7d2e0e1bc78f4ac59a123ddf8b74932d). Kuvien tuonti onnistuu raahaten ja pudottaen, tai normaalisti kuvapalvelujen välityksellä. Raahaamisesta ja pudottamisesta ohje tuolla: [https://gist.github.com/vinkla/](https://gist.github.com/vinkla/dca76249ba6b73c5dd66a4e986df4c8d). Tämän lataustapahtuman tuloksena saat kuvalinkin osoitteen jota voit käyttää myös Wiki kirjoittelun tukena. Wikin oma kirjoituskenttä ei ota vastaan kuvia esitetyllä tavalla, mutta saamaasi kuvalinkkiä voit käyttää samoin kuin kuvapalvelujenkin antamaa linkkiä.
+Tämä kuvien asemointi, tuotti päänvaivaa, kunnes löysin sivun jossa asia kerrotaan hyvin yksiselitteisesti: [https://gist.github.com/DavidWells/](https://gist.github.com/DavidWells/7d2e0e1bc78f4ac59a123ddf8b74932d). Kuvien tuonti onnistuu raahaten ja pudottaen, tai normaalisti kuvapalvelujen välityksellä. Raahaamisesta ja pudottamisesta ohje tuolla: [https://gist.github.com/vinkla/](https://gist.github.com/vinkla/dca76249ba6b73c5dd66a4e986df4c8d). Tämän lataustapahtuman tuloksena saat kuvalinkin osoitteen jota voit käyttää myös Wiki kirjoittelun tukena. Wikin oma kirjoituskenttä ei ota vastaan kuvia esitetyllä tavalla, mutta saamaasi kuvalinkkiä voit käyttää samoin kuin kuvapalvelujenkin antamaa linkkiä.
 
 ***
 
