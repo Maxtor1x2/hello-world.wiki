@@ -4,7 +4,10 @@ Tämä Wiki on osa ***hello-world*** prepositiotani. Olen uusi käyttäjä, ja l
 ![](https://s6.gifyu.com/images/Valinta_052.png)
 Uudella käyttäjälle tulee opetellessa tapahtumahistoriaan paljon paljastavia merkintöjä, jotka haluaisi poistaa näkyvistä kokonaan. Seuraavassa kerron kuinka se tapahtuu.
 
-Kloonaa prepositio omalle koneellesi. Voit tehdä sen noista ***"Clone or download"*** painikkeista tai sitten omalta koneeltasi käsin komennolla:
+<img align="right" width="154" src="https://s6.gifyu.com/images/Valinta_053.png">
+
+
+Kloonaa prepositio omalle koneellesi preposition pääsivulta. Voit tehdä sen noista ***"Clone or download"*** painikkeista tai sitten omalta koneeltasi käsin komennolla:
 ```bash
 git clone https://github.com/tunnuksesi/repositiosi.git
 ```
