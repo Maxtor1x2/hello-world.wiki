@@ -23,6 +23,13 @@ git push origin HEAD --force
 ## Wikin Revision historia
 Tämä wikin muutoshistoria ei ole pysyvä. Eilen tekemäni muutokset ovat historiasta kadonneet. Myöskin tuon sivun nimen korjailu nollaa muutoshistorian välittömästi.
 
+***
+
+## Kuvien asemointi
+Tämä tuotti päänvaivaa, kunnes löysin sivun jossa asia kerrotaan hyvin yksiselitteisesti: [https://gist.github.com/DavidWells/](https://gist.github.com/DavidWells/7d2e0e1bc78f4ac59a123ddf8b74932d)
+
+***
+
 ##### Mitähän tässä seuraavaksi tutkisi. Ehkä sekin selviää tässä myöhemmin. #####
 
 
